@@ -7,6 +7,7 @@ mkdir -p screenshots
 adb install -r app/build/outputs/apk/debug/app-debug.apk
 adb shell settings put global hide_error_dialogs 1
 sleep 20
+adb shell settings put secure immersive_mode_confirmations confirmed
 adb shell settings put global sysui_demo_allowed 1
 adb shell am broadcast -a com.android.systemui.demo -e command enter > /dev/null
 adb shell am broadcast -a com.android.systemui.demo -e command clock -e hhmm 0941 > /dev/null
