@@ -4,7 +4,9 @@
 
 How to load and show a full-screen interstitial ad with the Google Mobile Ads SDK, in Java.
 
-<!-- shots -->
+| The ad is loaded | Google's test ad |
+| :---: | :---: |
+| <img src="docs/screenshots/loaded.png" width="220" alt="The ad is loaded"> | <img src="docs/screenshots/interstitial.png" width="220" alt="Google's test ad"> |
 
 ## How it works
 
